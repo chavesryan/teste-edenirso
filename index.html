@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto de Web</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+   
+<div id="tarefas">
+        <h3>Adicionar Tarefa</h3>
+
+        <label>Título:</label>
+        <input id="titulo" type="text">
+
+        <label>Descrição:</label>
+        <input id="descricao" type="text">
+
+        <label>Prioridade:</label>
+        <select id="prioridade">
+            <option value="baixa">Baixa</option>
+            <option value="media">Média</option>
+            <option value="alta">Alta</option>
+        </select>
+
+        <label>Vencimento:</label>
+        <input id="vencimento" type="date">
+
+        <button onclick="adicionar()">Adicionar</button>
+    </div>
+
+    <div class="tabela">
+        <div class="colunas" id="afazer"><h2>A Fazer</h2></div>
+        <div class="colunas" id="progresso"><h2>Em Progresso</h2></div>
+        <div class="colunas" id="feito"><h2>Concluído</h2></div>
+    </div>
+
+
+    <script type="text/javascript" src="script.js"></script>   
+</body>
+</html>
